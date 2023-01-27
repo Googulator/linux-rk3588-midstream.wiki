@@ -16,6 +16,7 @@ Not working:
 - HDMI out
 - HDMI in
 - MicroSD
+- cpufreq
 
 Not tested:
 - Everything else
