@@ -10,6 +10,7 @@ Working:
 - USB 2.0 and 3.0 Type-A ports
 - Boot to userspace (from NVMe)
 - Ethernet (make sure you enable it in kconfig)
+- eDP display output (*)
 
 Not working:
 - USB or DP over Type-C port
@@ -20,3 +21,19 @@ Not working:
 
 Not tested:
 - Everything else
+
+(*) The Rock 5B doesn't have an eDP connector. However, eDP pins are shared with HDMI, so with a custom passive cable, it is possible to attach a DisplayPort-compatible display. The cable needs to be wired as follows:
+- GND -> GND
+- TMDS0(-) -> Lane 0(-)
+- TMDS0(+) -> Lane 0(+)
+- TMDS1(-) -> Lane 1(-)
+- TMDS1(+) -> Lane 1(+)
+- TMDS2(-) -> Lane 2(-)
+- TMDS2(+) -> Lane 2(+)
+- TMDS Clock(-) -> Lane 3(-)
+- TMDS Clock(+) -> Lane 3(+)
+- HEC(-) -> AUX(-)
+- HEC(+) -> AUX(+)
+- CEC -> HPD
+
+All others can be left unconnected.
