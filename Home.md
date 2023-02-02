@@ -37,3 +37,5 @@ Not tested:
 - CEC -> HPD
 
 All others can be left unconnected.
+
+I also had to add cma=256M to the kernel command line to make display output work, probably because of vop_mmu being disabled.
