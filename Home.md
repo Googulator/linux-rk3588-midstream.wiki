@@ -11,12 +11,13 @@ Working:
 - Boot to userspace (from NVMe)
 - Ethernet (make sure you enable it in kconfig)
 - eDP display output (*)
+- MicroSD (only if inserted on boot)
 
 Not working:
 - USB or DP over Type-C port
 - HDMI out
 - HDMI in
-- MicroSD
+- MicroSD hotplug
 - cpufreq
 
 Not tested:
