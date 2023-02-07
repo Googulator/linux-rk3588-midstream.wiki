@@ -10,12 +10,12 @@ Working:
 - USB 2.0 and 3.0 Type-A ports
 - Boot to userspace (from NVMe)
 - Ethernet (make sure you enable it in kconfig)
+- HDMI out (both ports - tested up to 1080p60)
 - eDP display output (*)
 - MicroSD (only if inserted on boot)
 
 Not working:
 - USB or DP over Type-C port
-- HDMI out
 - HDMI in
 - MicroSD hotplug
 - cpufreq
