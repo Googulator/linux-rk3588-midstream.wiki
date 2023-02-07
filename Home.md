@@ -15,7 +15,7 @@ Working:
 - MicroSD (only if inserted on boot)
 
 Not working:
-- USB or DP over Type-C port
+- USB or DP over Type-C port (USB-DP PHY issue)
 - HDMI in
 - MicroSD hotplug
 - cpufreq
