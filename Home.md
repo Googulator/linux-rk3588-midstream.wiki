@@ -19,6 +19,7 @@ Not working:
 - HDMI in
 - MicroSD hotplug
 - cpufreq
+- GPU acceleration
 
 Not tested:
 - Everything else
