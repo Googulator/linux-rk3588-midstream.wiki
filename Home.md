@@ -11,6 +11,8 @@ Working:
 - Boot to userspace (from NVMe)
 - Ethernet (make sure you enable it in kconfig)
 - HDMI out (both ports - tested up to 1080p60)
+- cpufreq scaling (up to 2.2 GHz, using standard Linux governors)
+- CPU thermal monitoring
 - eDP display output (*)
 - MicroSD (only if inserted on boot)
 
@@ -18,7 +20,8 @@ Not working:
 - USB or DP over Type-C port (USB-DP PHY issue)
 - HDMI in
 - MicroSD hotplug
-- cpufreq
+- PVTM
+- Full cpufreq range
 - GPU acceleration
 
 Not tested:
