@@ -7,18 +7,21 @@ Working:
 - PCIe 2.0 (Wi-Fi)
 - SPI flash
 - Type-C / PD negotiation
-- USB 2.0 and 3.0 Type-A ports
+- USB 2.0 and 3.0 (Type-A and Type-C ports - host mode only)
 - Boot to userspace (from NVMe)
 - Ethernet (make sure you enable it in kconfig)
 - HDMI out (both ports - tested up to 1080p60)
+- DP out over Type-C port
 - cpufreq scaling (up to 2.2 GHz, using standard Linux governors)
 - CPU thermal monitoring
 - eDP display output (*)
 - MicroSD (only if inserted on boot)
 
 Not working:
-- USB or DP over Type-C port (USB-DP PHY issue)
+- USB gadget mode over Type-C port
 - HDMI in
+- HDCP
+- VOP MMU
 - MicroSD hotplug
 - PVTM
 - Full cpufreq range
@@ -42,5 +45,3 @@ Not tested:
 - CEC -> HPD
 
 All others can be left unconnected.
-
-I also had to add cma=256M to the kernel command line to make display output work, probably because of vop_mmu being disabled.
