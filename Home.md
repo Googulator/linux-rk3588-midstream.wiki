@@ -12,10 +12,13 @@ Working:
 - Ethernet (make sure you enable it in kconfig)
 - HDMI out (both ports - tested up to 1080p60)
 - DP out over Type-C port
-- cpufreq scaling (up to 2.2 GHz, using standard Linux governors)
+- cpufreq scaling (up to 2.2 GHz, using standard Linux governors; broken on pancsf-midstream branch)
 - CPU thermal monitoring
 - eDP display output (*)
 - MicroSD (only if inserted on boot)
+
+Partially working:
+- GPU acceleration (only on pancsf-midstream branch, requires [pre-release mesa](https://gitlab.freedesktop.org/panfrost/mesa/-/tree/panfrost/v10-wip), glitches under certain workloads)
 
 Not working:
 - USB gadget mode over Type-C port
@@ -25,7 +28,6 @@ Not working:
 - MicroSD hotplug
 - PVTM
 - Full cpufreq range
-- GPU acceleration
 
 Not tested:
 - Everything else
