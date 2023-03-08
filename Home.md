@@ -18,7 +18,7 @@ Working:
 
 Partially working:
 - DP out over Type-C port (upto 1080p60, has issues with some docks & displays)
-- GPU acceleration (only on pancsf-midstream branch, requires [pre-release mesa](https://gitlab.freedesktop.org/panfrost/mesa/-/tree/panfrost/v10-wip), glitches under certain workloads)
+- GPU acceleration (only on pancsf-midstream branch, requires [pre-release mesa](https://gitlab.freedesktop.org/panfrost/mesa/-/tree/panfrost/v10-wip), glitches under certain workloads, on-demand frequency scaling unstable - use "performance" or "powersave" for devfreq)
 
 Not working:
 - USB gadget mode over Type-C port
