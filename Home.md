@@ -28,7 +28,6 @@ Not working:
 - MicroSD hotplug
 - PVTM
 - Full cpufreq range
-- GPU frequency scaling
 
 Not tested:
 - Everything else
