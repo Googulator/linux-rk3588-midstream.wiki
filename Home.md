@@ -12,7 +12,7 @@ Working:
 - Ethernet (make sure you enable it in kconfig)
 - HDMI out (both ports - tested up to 1080p60)
 - DP out over Type-C port
-- cpufreq scaling (up to 2.2 GHz, using standard Linux governors; broken on pancsf-midstream branch)
+- cpufreq scaling (up to 2.2 GHz, using standard Linux governors)
 - CPU thermal monitoring
 - eDP display output (*)
 - MicroSD (only if inserted on boot)
@@ -28,6 +28,7 @@ Not working:
 - MicroSD hotplug
 - PVTM
 - Full cpufreq range
+- GPU frequency scaling
 
 Not tested:
 - Everything else
