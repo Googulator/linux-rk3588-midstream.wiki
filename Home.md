@@ -26,6 +26,7 @@ Not working:
 - HDCP
 - VOP MMU
 - MicroSD hotplug
+- MicroSD command queuing (also missing in BSP kernel)
 - PVTM
 - Full cpufreq range
 
